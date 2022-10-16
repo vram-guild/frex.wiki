@@ -1,0 +1,14 @@
+# Implementing a FREX Renderer
+
+## Create RenderMaterial implementation
+Extend BaseRenderMaterial. If needed, add some mapping mechanism to drawable state.
+
+## Create your Renderer class
+Should be a singleton.
+Extends from BaseRenderer is easiest.
+Uses base implementations of mesh builder and texture manager.
+
+## Startup
+
+### Register features
+FrexFeature.registerFeatures(FrexFeature.UPDATE_MATERIAL_REGISTRATION);
